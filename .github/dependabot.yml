@@ -1,4 +1,4 @@
-# Major updates match no version group, so each one comes as its own PR.
+# Only the `fumadocs` group takes major updates. Every other major update comes as its own PR.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -7,9 +7,13 @@ updates:
       interval: monthly
     cooldown:
       default-days: 7
+    open-pull-requests-limit: 2
     commit-message:
       prefix: chore(deps)
     groups:
+      # These packages need matching versions. Keep this group first, because GitHub uses the first group that matches.
+      fumadocs:
+        patterns: ["fumadocs-*"]
       npm:
         update-types: [minor, patch]
       npm-security:
@@ -22,6 +26,7 @@ updates:
       interval: quarterly
     cooldown:
       default-days: 7
+    open-pull-requests-limit: 2
     commit-message:
       prefix: chore(deps)
     groups:
