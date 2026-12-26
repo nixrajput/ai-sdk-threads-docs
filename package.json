@@ -53,6 +53,6 @@
     "resumable-stream": "2.2.13",
     "tailwindcss": "4.3.5",
     "tsx": "4.23.16",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   }
 }
