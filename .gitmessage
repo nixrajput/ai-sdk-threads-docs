@@ -1,0 +1,26 @@
+# <type>: <summary>
+#
+# - <one change and its reason>
+# - <another change>
+#
+# Types:
+#   docs      documentation pages
+#   feat      a new site feature
+#   fix       a bug fix on the site
+#   refactor  code change without a change in behavior
+#   chore     maintenance, such as dependency updates
+#   ci        workflows
+#   build     build system or runtime version
+#   perf      faster or smaller pages
+#
+# Rules:
+# - Subject: at most 50 characters, imperative ("add", not "added"), no trailing period.
+# - Leave one empty line before the body. Wrap the body at 72 characters.
+# - Leave out the body if the subject says it all.
+# - No co-author or "generated with" lines.
+#
+# Example:
+# docs: cover dry runs of the migrate command
+#
+# - Show --dry-run first, because the real run restamps every row
+#   that the current SDK can read.

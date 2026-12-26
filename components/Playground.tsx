@@ -19,8 +19,9 @@ const THREAD_ID = "demo";
 
 // Versioned: the DDL runs CREATE TABLE IF NOT EXISTS, so a returning visitor keeps the
 // schema from their first visit. Bump this whenever playground-ddl.ts changes, or they get
-// a stale database that the boot probe is too shallow to catch.
-const DB_NAME = "idb://ai-sdk-threads-demo-v1";
+// a stale database that the boot probe is too shallow to catch. Bump it too when PGlite moves
+// to a new Postgres major: that version cannot open the old files.
+const DB_NAME = "idb://ai-sdk-threads-demo-v2";
 
 // Module-level and never a parameter: this string is the specifier of a dynamic import, so
 // anything caller-supplied reaching it would be script execution on our own origin.
