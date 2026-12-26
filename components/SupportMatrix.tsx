@@ -1,9 +1,9 @@
 const REQUIREMENTS = [
   { label: "Node.js", value: ">=20" },
-  { label: "ai", value: ">=6 <8, gated on both in CI" },
+  { label: "ai", value: ">=6.0.214 <7 || >=7.0.4 <8, gated on both in CI" },
   { label: "Module format", value: "ESM only" },
   { label: "Database", value: "Postgres, or SQLite via ./sqlite" },
-  { label: "drizzle-orm", value: "^0.45, optional" },
+  { label: "drizzle-orm", value: "^0.45.2, optional" },
   { label: "resumable-stream", value: "^2.2, optional" },
 ] as const;
 
