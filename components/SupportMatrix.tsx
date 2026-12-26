@@ -4,7 +4,7 @@ const REQUIREMENTS = [
   { label: "Module format", value: "ESM only" },
   { label: "Database", value: "Postgres, or SQLite via ./sqlite" },
   { label: "drizzle-orm", value: "^0.45.2, optional" },
-  { label: "resumable-stream", value: "^2.2, optional" },
+  { label: "resumable-stream", value: "^2.2.10, optional" },
 ] as const;
 
 const EXPORTS = [".", "./drizzle", "./handler", "./resume", "./sqlite", "./cli"];
