@@ -11,10 +11,11 @@ updates:
     commit-message:
       prefix: chore(deps)
     groups:
-      # These packages need matching versions. Keep this group first, because GitHub uses the first group that matches.
+      # These packages need matching versions. This works only while the `npm` group below has `patterns: ["*"]`.
       fumadocs:
         patterns: ["fumadocs-*"]
       npm:
+        patterns: ["*"]
         update-types: [minor, patch]
       npm-security:
         applies-to: security-updates
@@ -31,6 +32,7 @@ updates:
       prefix: chore(deps)
     groups:
       actions:
+        patterns: ["*"]
         update-types: [minor, patch]
       actions-security:
         applies-to: security-updates
